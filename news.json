@@ -10,16 +10,18 @@
    "src": "경향신문",
    "thumb": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.7f10fc0506504a22b20a1fbcaa6e769a_P1.gif",
    "credit": "사진: 제주해양경찰서 제공 · 경향신문",
-   "lang": "ko"
+   "lang": "en",
+   "sum": "생후 1년이 안 된 1.5m 크기의 어린 큰돌고래가 무리와 떨어져 제주항에 머물고 있어요. 해경은 배끼리 부딪히지 않게 조심하고, 먹이는 주지 말라고 당부했어요."
   },
   {
    "date": "2026-12-03",
    "tag": "세계 거북",
    "title": "네덜란드 공항에서 희귀 거북 26마리 압수 — 그 종 전체의 10%",
    "img": "inat/sinensis-1.jpg",
-   "url": "https://news.mongabay.com/list/turtles/",
+   "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
    "src": "Mongabay",
-   "lang": "en"
+   "lang": "en",
+   "sum": "네덜란드 공항에서 희귀 거북 26마리가 압수됐어요. 그 종 전체의 약 10%나 되는 숫자라, 야생 거북 밀거래가 얼마나 심각한지 보여 줘요."
   },
   {
    "date": "2026-11-30",
@@ -30,16 +32,18 @@
    "src": "The Star",
    "thumb": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4239365.jpg",
    "credit": "사진: 다큐제주 · The Star",
-   "lang": "en"
+   "lang": "en",
+   "sum": "제주대 연구진과 다큐제주가 드론으로 제주시 평대리 앞바다에서 남방큰돌고래 약 160마리를 한꺼번에 찍었어요. 이 조사는 폐어구에 걸린 돌고래를 찾아 구조하는 데도 쓰여요."
   },
   {
    "date": "2026-11-26",
    "tag": "세계 거북",
    "title": "말레이시아 강거북을 밤새 지키는 '밤의 파수꾼'들",
    "img": "inat/jara-4.jpg",
-   "url": "https://news.mongabay.com/list/turtles/",
+   "url": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/",
    "src": "Mongabay",
-   "lang": "en"
+   "lang": "en",
+   "sum": "말레이시아에서는 「겡 뚠뚱」이라 불리는 지킴이들이 밤마다 강가를 지켜요. 위급 단계의 멸종위기종인 강거북의 알과 둥지를 지키기 위한 활동이에요."
   },
   {
    "date": "2026-10-14",
@@ -48,7 +52,8 @@
    "img": "tmp-s3.jpg",
    "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=288071&topic=C",
    "src": "해양수산부",
-   "lang": "ko"
+   "lang": "ko",
+   "sum": "2019년 서귀포 해안에서 어구에 크게 다쳐 구조된 붉은바다거북이 7년 동안 수술을 7번 받았어요. 그리고 10월 15일 성산 광치기해변에서 다시 바다로 돌아갔어요."
   },
   {
    "date": "2026-07-10",
@@ -59,7 +64,8 @@
    "src": "뉴스펭귄",
    "thumb": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/10/552812-jEhW40C/20260710142814716ajah.jpg",
    "credit": "사진: 제보자 제공 · 뉴스펭귄",
-   "lang": "ko"
+   "lang": "ko",
+   "sum": "경주 문무대왕릉 근처 바닷가에서 누군가 풀어 준 붉은귀거북이 다친 채 발견됐지만 결국 죽었어요. 민물거북은 바다에서 살 수 없고, 생태계교란종을 풀어 주는 건 법으로 금지돼 있어요."
   }
  ]
 }

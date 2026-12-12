@@ -10,16 +10,18 @@
    "src": "Kyunghyang",
    "thumb": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.7f10fc0506504a22b20a1fbcaa6e769a_P1.gif",
    "credit": "Photo: Jeju Coast Guard · Kyunghyang",
-   "lang": "ko"
+   "lang": "en",
+   "sum": "A young bottlenose dolphin, under a year old and about 1.5 m long, has been staying in Jeju Port after losing its group. The Coast Guard asked boats to steer carefully and people not to feed it."
   },
   {
    "date": "2026-12-03",
    "tag": "World turtles",
    "title": "26 rare turtles seized at a Dutch airport — 10% of the species",
    "img": "inat/sinensis-1.jpg",
-   "url": "https://news.mongabay.com/list/turtles/",
+   "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
    "src": "Mongabay",
-   "lang": "en"
+   "lang": "en",
+   "sum": "Officials at a Dutch airport seized 26 rare turtles. That is about a tenth of the whole species, showing how serious the wild turtle trade is."
   },
   {
    "date": "2026-11-30",
@@ -30,16 +32,18 @@
    "src": "The Star",
    "thumb": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4239365.jpg",
    "credit": "Photo: Docu Jeju TV · The Star",
-   "lang": "en"
+   "lang": "en",
+   "sum": "Jeju National University and Docu Jeju used drones to film about 160 Indo-Pacific bottlenose dolphins at once off Pyeongdae-ri. The survey also helps find dolphins caught in discarded fishing gear."
   },
   {
    "date": "2026-11-26",
    "tag": "World turtles",
    "title": "The night watchmen guarding Malaysia’s river terrapins",
    "img": "inat/jara-4.jpg",
-   "url": "https://news.mongabay.com/list/turtles/",
+   "url": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/",
    "src": "Mongabay",
-   "lang": "en"
+   "lang": "en",
+   "sum": "In Malaysia, guardians known locally as Geng Tuntung watch riverbanks at night. Their work protects critically endangered river terrapins."
   },
   {
    "date": "2026-10-14",
@@ -48,7 +52,8 @@
    "img": "tmp-s3.jpg",
    "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=288071&topic=C",
    "src": "Ministry of Oceans",
-   "lang": "ko"
+   "lang": "ko",
+   "sum": "A loggerhead turtle rescued in 2019 with deep wounds from fishing gear had seven surgeries over seven years. On Oct. 15 it was released back to the sea at Gwangchigi Beach in Seongsan."
   },
   {
    "date": "2026-07-10",
@@ -59,7 +64,8 @@
    "src": "Newspenguin",
    "thumb": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/10/552812-jEhW40C/20260710142814716ajah.jpg",
    "credit": "Photo: reader-provided · Newspenguin",
-   "lang": "ko"
+   "lang": "ko",
+   "sum": "A red-eared slider someone released on a beach near Gyeongju was found injured and later died. Freshwater turtles cannot live in the sea, and releasing invasive species is against the law."
   }
  ]
 }
