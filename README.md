@@ -1,6 +1,6 @@
 # species-keeper-news
 
-「Brandon의 보호종 지킴이」 앱(https://species-keeper.netlify.app)의 **이달의 지킴이 소식** 데이터 저장소입니다.
+「Brandon의 보호종 지킴이」 앱(https://species-keeper.yenvan201478.workers.dev)의 **이달의 지킴이 소식** 데이터 저장소입니다.
 
 - `news.json` — 한국어 소식
 - `news-en.json` — 영어 소식
