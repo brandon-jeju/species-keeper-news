@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "date": "2026-12-12",
+   "tag": "Sea turtles",
+   "title": "Over 70 dead sea turtles wash up in Romblon, Philippines",
+   "sum": "Since late November, dead sea turtles have kept washing ashore on islands in Romblon province. The cause is still unknown, and several agencies are investigating together.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2026/12/Screenshot_(1563)_2026_12_12_23_51_39.jpg",
+   "credit": "Photo: GMA News",
+   "url": "https://gmanetwork.com/news/topstories/regions/1012451/over-70-dead-sea-turtles-found-along-romblon-coasts/story",
+   "src": "GMA News"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "Jeju sea",
+   "title": "Young dolphin stays in Jeju port for a third day — Jeju widens its rescue team",
+   "sum": "A young common dolphin, likely separated from its mother, has not left Jeju port for three days. Jeju is expanding its dolphin rescue team to help other protected sea animals too, from rescue to release.",
+   "lang": "ko",
+   "img": "inat/dolphin-4.jpg",
+   "thumb": "https://image.fnnews.com/resource/media/image/2026/12/11/202612111917461484_e.jpeg",
+   "credit": "Photo: Jeju Province · Financial News",
+   "url": "https://www.fnnews.com/news/202612111916101010",
+   "src": "Financial News"
+  },
   {
    "date": "2026-12-09",
    "tag": "Jeju sea",
