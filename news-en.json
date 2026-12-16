@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "items": [
   {
    "date": "2026-12-13",
@@ -36,6 +36,18 @@
    "credit": "Photo: Jeju Province · Financial News",
    "url": "https://www.fnnews.com/news/202612111916101010",
    "src": "Financial News"
+  },
+  {
+   "date": "2026-12-09",
+   "tag": "Sea turtles",
+   "title": "US groups sue over delayed green sea turtle habitat protection",
+   "sum": "Two conservation groups went to court because US agencies still have not finalized habitat protections for green sea turtles that were proposed in 2023. Safe nesting beaches and ocean nursery areas are key to helping these turtles recover.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://s3-us-west-2.amazonaws.com/s3-wagtail.biolgicaldiversity.org/images/RSGreen_sea_turtle_Ali_Bayless_NOAA_NMFS_PIFSC_.original_X5qZNdk.jpg",
+   "credit": "Photo: Ali Bayless, NOAA/NMFS/PIFSC · Center for Biological Diversity",
+   "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-challenges-failure-to-protect-habitat-for-green-sea-turtles-2026-12-09/",
+   "src": "Center for Biological Diversity"
   },
   {
    "date": "2026-12-09",

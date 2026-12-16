@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "items": [
   {
    "date": "2026-12-13",
@@ -36,6 +36,18 @@
    "credit": "사진: 제주특별자치도 제공 · 파이낸셜뉴스",
    "url": "https://www.fnnews.com/news/202612111916101010",
    "src": "파이낸셜뉴스"
+  },
+  {
+   "date": "2026-12-09",
+   "tag": "바다거북",
+   "title": "미국 환경단체, 푸른바다거북 서식지 보호 늦어진다며 소송",
+   "sum": "미국 환경단체 두 곳이 정부가 3년 전 제안한 푸른바다거북 서식지 보호 지정을 아직 마무리하지 않았다며 법원에 소송을 냈어요. 알 낳는 해변과 어린 거북이 자라는 바다가 지켜져야 거북 수가 회복될 수 있기 때문이에요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://s3-us-west-2.amazonaws.com/s3-wagtail.biolgicaldiversity.org/images/RSGreen_sea_turtle_Ali_Bayless_NOAA_NMFS_PIFSC_.original_X5qZNdk.jpg",
+   "credit": "사진: Ali Bayless, NOAA/NMFS/PIFSC · 생물다양성센터",
+   "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-challenges-failure-to-protect-habitat-for-green-sea-turtles-2026-12-09/",
+   "src": "생물다양성센터(Center for Biological Diversity)"
   },
   {
    "date": "2026-12-09",
