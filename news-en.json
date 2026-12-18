@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
+  {
+   "date": "2026-12-18",
+   "tag": "Sea turtles",
+   "title": "Romblon sea turtle deaths rise to 206 as the search for a cause goes on",
+   "sum": "The number of sea turtles found dead in Romblon, Philippines, has climbed to 206, and police are now checking whether illegal fishing played a part. No cause has been confirmed yet, and finding it is key to protecting the turtles that remain.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2026/12/939709707_1889329185836024_227409752655373412_n_2026_12_18_10_44_12.jpg",
+   "credit": "Photo: DENR MIMAROPA · GMA News",
+   "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
+   "src": "GMA News"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "Seoul streams",
+   "title": "A winter meal of 100 kg of rice seed for Seoul's mandarin ducks",
+   "sum": "On December 13, the Korea Green Foundation and its donors left 100 kg of rice seed at a bird shelter on Jungnangcheon stream and watched the winter birds. Mandarin ducks spend the winter there and otters live there too, making it a precious home for wildlife in the city.",
+   "lang": "ko",
+   "img": "inat/jara-3.jpg",
+   "thumb": "https://cdn.newstap.co.kr/news/photo/202612/340066_452121_4346.jpg",
+   "credit": "Photo: Korea Green Foundation · Newstap",
+   "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340066",
+   "src": "Newstap"
+  },
   {
    "date": "2026-12-15",
    "tag": "World turtles",

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
+  {
+   "date": "2026-12-18",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론 바다거북 피해 206마리로 늘어 — 원인 조사 중",
+   "sum": "필리핀 롬블론에서 숨진 채 발견된 바다거북이 206마리까지 늘자, 경찰도 불법 어업과 관련이 있는지 살펴보기 시작했어요. 아직 정확한 원인은 밝혀지지 않았고, 원인을 알아야 남은 거북을 지킬 방법도 찾을 수 있어요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2026/12/939709707_1889329185836024_227409752655373412_n_2026_12_18_10_44_12.jpg",
+   "credit": "사진: 필리핀 환경천연자원부(DENR) 미마로파 제공 · GMA News",
+   "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
+   "src": "GMA News"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "서울 하천",
+   "title": "중랑천 원앙에게 겨울 밥상을 — 볍씨 100kg 선물",
+   "sum": "환경재단과 후원자들이 12월 13일 서울 중랑천의 새 쉼터에 볍씨 100kg을 놓고 겨울 철새를 관찰했어요. 중랑천은 원앙이 겨울을 나고 수달과 각시붕어도 사는 곳이라, 도시 속 생물들에게 소중한 보금자리예요.",
+   "lang": "ko",
+   "img": "inat/jara-3.jpg",
+   "thumb": "https://cdn.newstap.co.kr/news/photo/202612/340066_452121_4346.jpg",
+   "credit": "사진: 환경재단 · 뉴스탭",
+   "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340066",
+   "src": "뉴스탭"
+  },
   {
    "date": "2026-12-15",
    "tag": "세계 거북",
