@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-19",
+   "tag": "바다거북",
+   "title": "태국 팡응아 해변에서 장수거북 알 126개 발견",
+   "sum": "태국 팡응아 해변에서 올겨울 세 번째 장수거북 둥지가 발견됐어요. 바닷물에 잠길 위험이 있어 알을 안전한 곳으로 옮겼고, 아기 거북은 약 두 달 뒤 깨어날 것으로 보여요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-37.jpg",
+   "credit": "사진: Khaosod English",
+   "url": "https://khaosodenglish.com/life/animal/2026/12/19/leatherback-turtle-nest-with-126-eggs-found-on-phang-nga-beach",
+   "src": "Khaosod English"
+  },
   {
    "date": "2026-12-18",
    "tag": "바다거북",
@@ -12,6 +24,18 @@
    "credit": "사진: 필리핀 환경천연자원부(DENR) 미마로파 제공 · GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "제주 바다",
+   "title": "제주항 아기 참돌고래, 일주일 넘게 머물러 — 구조 대신 지켜보기로",
+   "sum": "9일 제주항에 혼자 들어온 한 살 안 된 참돌고래가 일주일 넘게 항구에 머물고 있어요. 억지로 구조하면 크게 스트레스를 받을 수 있어, 정부는 우선 상태를 지켜보기로 했어요.",
+   "lang": "ko",
+   "img": "inat/dolphin-4.jpg",
+   "thumb": "https://www.segye.com/content/image/2026/12/17/20261217512520.jpg",
+   "credit": "사진: 뉴시스 · 세계일보",
+   "url": "https://www.segye.com/newsView/20261217512550",
+   "src": "세계일보"
   },
   {
    "date": "2026-12-15",

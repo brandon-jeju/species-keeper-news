@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-19",
+   "tag": "Sea turtles",
+   "title": "Leatherback nest with 126 eggs found on a beach in Phang Nga, Thailand",
+   "sum": "A leatherback turtle nest, the third this season, has been found on a beach in Phang Nga, Thailand. High tides could have flooded it, so the eggs were moved somewhere safer and should hatch in about two months.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-37.jpg",
+   "credit": "Photo: Khaosod English",
+   "url": "https://khaosodenglish.com/life/animal/2026/12/19/leatherback-turtle-nest-with-126-eggs-found-on-phang-nga-beach",
+   "src": "Khaosod English"
+  },
   {
    "date": "2026-12-18",
    "tag": "Sea turtles",
@@ -12,6 +24,18 @@
    "credit": "Photo: DENR MIMAROPA · GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "Jeju sea",
+   "title": "Young dolphin still in Jeju Port after a week — watched, not rescued",
+   "sum": "A common dolphin less than a year old has stayed in Jeju Port for over a week since arriving alone on December 9. A rescue could cause it serious stress, so officials have chosen to keep watching it for now.",
+   "lang": "ko",
+   "img": "inat/dolphin-4.jpg",
+   "thumb": "https://www.segye.com/content/image/2026/12/17/20261217512520.jpg",
+   "credit": "Photo: Newsis · Segye Ilbo",
+   "url": "https://www.segye.com/newsView/20261217512550",
+   "src": "Segye Ilbo"
   },
   {
    "date": "2026-12-15",
