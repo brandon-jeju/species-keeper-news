@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "date": "2026-12-19",
+   "tag": "바다거북",
+   "title": "필리핀, 바다거북 떼죽음 막으려 유자망 30일 금지",
+   "sum": "필리핀 농업부가 바다거북 200여 마리가 죽은 롬블론 바다에서 큰 그물(유자망) 사용을 30일간 막았어요. 원인이 밝혀지기 전이지만 멸종위기 거북을 먼저 지키려는 조치예요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2026/12/turtle_2026_12_14_20_43_48.jpg",
+   "credit": "사진: DENR-MIMAROPA · GMA News",
+   "url": "https://gmanetwork.com/news/topstories/regions/1013140/da-imposes-30-day-ban-on-use-of-fishing-gill-nets-amid-romblon-turtle-deaths/story",
+   "src": "GMA News"
+  },
   {
    "date": "2026-12-19",
    "tag": "바다거북",
@@ -24,6 +36,18 @@
    "credit": "사진: 필리핀 환경천연자원부(DENR) 미마로파 제공 · GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "바다거북",
+   "title": "코스타리카 국립공원에서 바다거북 알 82개 압수",
+   "sum": "코스타리카 마누엘 안토니오 국립공원 순찰대가 몰래 가져가던 올리브각시바다거북 알 82개를 찾아냈어요. 취약종인 이 거북의 알 밀거래가 올해 여러 번 적발돼 단속이 계속되고 있어요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://ticotimes.net/wp-content/uploads/2026/12/wildlife-hatchling-turtle.jpg",
+   "credit": "사진: The Tico Times",
+   "url": "https://ticotimes.net/2026/12/17/manuel-antonio-sea-turtle-eggs-seized",
+   "src": "The Tico Times"
   },
   {
    "date": "2026-12-17",
@@ -74,18 +98,6 @@
    "src": "Nature World News"
   },
   {
-   "date": "2026-12-11",
-   "tag": "바다거북",
-   "title": "미국 환경단체, 푸른바다거북 서식지 보호 늦어진다며 소송",
-   "sum": "미국 환경단체 두 곳이 2023년에 제안된 푸른바다거북 보호 서식지 지정을 정부가 기한이 지나도록 끝내지 않았다며 소송을 냈어요. 보호 서식지로 정해져야 거북이 알을 낳는 해변과 바다를 법으로 지킬 수 있어요.",
-   "lang": "en",
-   "img": "tmp-s3.jpg",
-   "thumb": "https://d.natureworldnews.com/en/full/58095/green-sea-turtle.jpg",
-   "credit": "사진: GREG WOOD/AFP via Getty Images · Nature World News",
-   "url": "https://www.natureworldnews.com/articles/74405/20261211/lawsuit-targets-overdue-habitat-protections-six-green-sea-turtle-populations.htm",
-   "src": "Nature World News"
-  },
-  {
    "date": "2026-12-13",
    "tag": "제주 바다",
    "title": "제주항 아기 참돌고래, 12일엔 안 보여 — 바다로 떠났을까?",
@@ -108,6 +120,18 @@
    "credit": "사진: GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1012451/over-70-dead-sea-turtles-found-along-romblon-coasts/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "바다거북",
+   "title": "미국 환경단체, 푸른바다거북 서식지 보호 늦어진다며 소송",
+   "sum": "미국 환경단체 두 곳이 2023년에 제안된 푸른바다거북 보호 서식지 지정을 정부가 기한이 지나도록 끝내지 않았다며 소송을 냈어요. 보호 서식지로 정해져야 거북이 알을 낳는 해변과 바다를 법으로 지킬 수 있어요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://d.natureworldnews.com/en/full/58095/green-sea-turtle.jpg",
+   "credit": "사진: GREG WOOD/AFP via Getty Images · Nature World News",
+   "url": "https://www.natureworldnews.com/articles/74405/20261211/lawsuit-targets-overdue-habitat-protections-six-green-sea-turtle-populations.htm",
+   "src": "Nature World News"
   },
   {
    "date": "2026-12-11",

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "date": "2026-12-19",
+   "tag": "Sea turtles",
+   "title": "Philippines pauses gill nets for 30 days after mass turtle deaths",
+   "sum": "The Philippine agriculture department banned drift gill nets for 30 days in waters off Romblon, where more than 200 sea turtles have died. The cause is still under investigation, but the ban aims to protect endangered turtles in the meantime.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2026/12/turtle_2026_12_14_20_43_48.jpg",
+   "credit": "Photo: DENR-MIMAROPA · GMA News",
+   "url": "https://gmanetwork.com/news/topstories/regions/1013140/da-imposes-30-day-ban-on-use-of-fishing-gill-nets-amid-romblon-turtle-deaths/story",
+   "src": "GMA News"
+  },
   {
    "date": "2026-12-19",
    "tag": "Sea turtles",
@@ -24,6 +36,18 @@
    "credit": "Photo: DENR MIMAROPA · GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1013043/pnp-probes-illegal-fishing-amid-mass-turtle-deaths-in-romblon/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-17",
+   "tag": "Sea turtles",
+   "title": "Rangers find 82 stolen sea turtle eggs in Costa Rican park",
+   "sum": "Rangers in Manuel Antonio National Park caught a person carrying 82 olive ridley turtle eggs hidden in plastic bags. It is one of several egg seizures in Costa Rica this year, showing poaching remains a threat to this vulnerable species.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://ticotimes.net/wp-content/uploads/2026/12/wildlife-hatchling-turtle.jpg",
+   "credit": "Photo: The Tico Times",
+   "url": "https://ticotimes.net/2026/12/17/manuel-antonio-sea-turtle-eggs-seized",
+   "src": "The Tico Times"
   },
   {
    "date": "2026-12-17",
@@ -74,18 +98,6 @@
    "src": "Nature World News"
   },
   {
-   "date": "2026-12-11",
-   "tag": "Sea turtles",
-   "title": "US groups sue over delayed habitat protection for green sea turtles",
-   "sum": "Two US conservation groups sued the government for not finishing the protected-habitat plan for green sea turtles it proposed in 2023. Without that step, the beaches and waters the turtles rely on lack an important legal shield.",
-   "lang": "en",
-   "img": "tmp-s3.jpg",
-   "thumb": "https://d.natureworldnews.com/en/full/58095/green-sea-turtle.jpg",
-   "credit": "Photo: GREG WOOD/AFP via Getty Images · Nature World News",
-   "url": "https://www.natureworldnews.com/articles/74405/20261211/lawsuit-targets-overdue-habitat-protections-six-green-sea-turtle-populations.htm",
-   "src": "Nature World News"
-  },
-  {
    "date": "2026-12-13",
    "tag": "Jeju sea",
    "title": "Baby dolphin not seen in Jeju port on Dec. 12 — has it left?",
@@ -108,6 +120,18 @@
    "credit": "Photo: GMA News",
    "url": "https://gmanetwork.com/news/topstories/regions/1012451/over-70-dead-sea-turtles-found-along-romblon-coasts/story",
    "src": "GMA News"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "Sea turtles",
+   "title": "US groups sue over delayed habitat protection for green sea turtles",
+   "sum": "Two US conservation groups sued the government for not finishing the protected-habitat plan for green sea turtles it proposed in 2023. Without that step, the beaches and waters the turtles rely on lack an important legal shield.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://d.natureworldnews.com/en/full/58095/green-sea-turtle.jpg",
+   "credit": "Photo: GREG WOOD/AFP via Getty Images · Nature World News",
+   "url": "https://www.natureworldnews.com/articles/74405/20261211/lawsuit-targets-overdue-habitat-protections-six-green-sea-turtle-populations.htm",
+   "src": "Nature World News"
   },
   {
    "date": "2026-12-11",
