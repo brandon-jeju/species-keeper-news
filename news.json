@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-21",
+   "tag": "제주 숲",
+   "title": "제주 초등학생들, 멸종위기 애기뿔소똥구리를 목장에 풀어 줬어요",
+   "sum": "서귀포 신례초 학생 48명이 지난 9월 남원읍 마을 목장에 멸종위기 애기뿔소똥구리를 놓아주는 등 제주 학교들이 생태 수업 사례를 나눴다. 소똥을 치우며 초원을 건강하게 하는 곤충을 아이들이 직접 지키며 배운다는 점에서 뜻깊다.",
+   "lang": "ko",
+   "img": "inat/aegippul-3.jpg",
+   "thumb": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210838031945_e.png",
+   "credit": "사진: 제주특별자치도교육청 제공 · 파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612210837092964",
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "date": "2026-12-21",
+   "tag": "세계 거북",
+   "title": "미국, 블랜딩거북을 '위협종'으로 지정하려 해요",
+   "sum": "미국 어류야생동물국이 서식지 감소, 찻길 사고, 밀렵 때문에 줄어드는 블랜딩거북을 멸종위기종법상 위협종으로 올리자고 제안했다. 다 크는 데 18년 가까이 걸리는 거북이라 길 밑 통로나 동물원의 어린 거북 키우기 같은 보호가 중요하다.",
+   "lang": "en",
+   "img": "inat/jara-4.jpg",
+   "thumb": "https://npr.brightspotcdn.com/dims4/default/0e4f759/2147483647/strip/true/crop/1700x893+0+131/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F6c%2Fc637d00b4376b6b0e6c8acedb7ab%2Fturtle2.jpeg",
+   "credit": "사진: Blank Park Zoo 제공 · St. Louis Public Radio",
+   "url": "https://www.stlpr.org/2026-12-21/blandings-turtle-threatened-decline",
+   "src": "St. Louis Public Radio"
+  },
   {
    "date": "2026-12-19",
    "tag": "바다거북",

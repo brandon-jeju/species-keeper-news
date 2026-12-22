@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-21",
+   "tag": "Jeju forest",
+   "title": "Jeju schoolkids set endangered dung beetles free on a village pasture",
+   "sum": "Students from a Seogwipo elementary school released endangered lesser horned dung beetles onto a village pasture, one of several nature classes Jeju schools shared this month. Kids learn by helping an insect that keeps grasslands healthy by recycling cow dung.",
+   "lang": "ko",
+   "img": "inat/aegippul-3.jpg",
+   "thumb": "https://image.fnnews.com/resource/media/image/2026/12/21/202612210838031945_e.png",
+   "credit": "Photo: Jeju Office of Education · The Financial News",
+   "url": "https://www.fnnews.com/news/202612210837092964",
+   "src": "The Financial News"
+  },
+  {
+   "date": "2026-12-21",
+   "tag": "World turtles",
+   "title": "U.S. moves to list Blanding's turtle as threatened",
+   "sum": "U.S. wildlife officials proposed protecting Blanding's turtle as a threatened species because of habitat loss, road deaths and poaching. Since these turtles need almost two decades to grow up, road tunnels and zoo head-start programs matter a lot.",
+   "lang": "en",
+   "img": "inat/jara-4.jpg",
+   "thumb": "https://npr.brightspotcdn.com/dims4/default/0e4f759/2147483647/strip/true/crop/1700x893+0+131/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fef%2F6c%2Fc637d00b4376b6b0e6c8acedb7ab%2Fturtle2.jpeg",
+   "credit": "Photo: Blank Park Zoo · St. Louis Public Radio",
+   "url": "https://www.stlpr.org/2026-12-21/blandings-turtle-threatened-decline",
+   "src": "St. Louis Public Radio"
+  },
   {
    "date": "2026-12-19",
    "tag": "Sea turtles",
