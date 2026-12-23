@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-22",
+   "tag": "세계 거북",
+   "title": "미국 앨라배마, 보호 거북 밀거래 혐의로 126건 기소",
+   "sum": "미국 앨라배마에서 상자거북과 멸종위기 납작사향거북을 불법으로 잡아 팔려 한 혐의로 한 남성이 126건의 혐의를 받게 됐어요. 납작사향거북은 세계에서 앨라배마의 한 강 줄기에만 사는 거북이라, 밀거래를 막는 일이 아주 중요해요.",
+   "lang": "en",
+   "img": "inat/jara-4.jpg",
+   "thumb": "https://abc3340.com/resources/media2/16x9/986/1320/8x0/90/0cdd95bb-c1ab-4251-8cb9-dca764b4cd40-Screenshot20261218160652.png",
+   "credit": "사진: ABC 33/40",
+   "url": "https://abc3340.com/news/abc-3340-news-iteam/alabama-turtle-investigation-leads-to-126-criminal-charges-70k-cash-seizure",
+   "src": "ABC 33/40"
+  },
+  {
+   "date": "2026-12-21",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론, 살아남은 푸른바다거북 한 마리 구조",
+   "sum": "필리핀 롬블론에서 죽은 채 발견된 바다거북이 239마리로 늘어난 가운데, 살아 있는 푸른바다거북 한 마리가 구조돼 보살핌을 받고 있어요. 해경이 바닷속 조사에 나서고 원인 찾기가 이어지고 있어, 떼죽음의 이유를 밝히는 게 중요해요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/20/1_2026-12-20_20-28-35.jpg",
+   "credit": "사진: DENR Mimaropa · 필리핀스타",
+   "url": "https://www.philstar.com/world/2026/12/21/2578105/1-sea-turtle-saved-romblon",
+   "src": "필리핀스타"
+  },
   {
    "date": "2026-12-21",
    "tag": "제주 숲",

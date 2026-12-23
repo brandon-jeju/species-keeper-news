@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-22",
+   "tag": "World turtles",
+   "title": "Alabama case brings 126 charges over protected turtles",
+   "sum": "An Iowa man faces 126 charges in Alabama tied to taking and selling box turtles and threatened flattened musk turtles. That musk turtle lives in just one river system on Earth, so stopping poachers is vital for its survival.",
+   "lang": "en",
+   "img": "inat/jara-4.jpg",
+   "thumb": "https://abc3340.com/resources/media2/16x9/986/1320/8x0/90/0cdd95bb-c1ab-4251-8cb9-dca764b4cd40-Screenshot20261218160652.png",
+   "credit": "Photo: ABC 33/40",
+   "url": "https://abc3340.com/news/abc-3340-news-iteam/alabama-turtle-investigation-leads-to-126-criminal-charges-70k-cash-seizure",
+   "src": "ABC 33/40"
+  },
+  {
+   "date": "2026-12-21",
+   "tag": "Sea turtles",
+   "title": "One green sea turtle rescued alive in Romblon",
+   "sum": "As the count of dead sea turtles in Romblon, Philippines, climbed to 239, officials rescued a living green sea turtle and are caring for it. The coast guard is surveying the seabed while the search for the cause of the die-off goes on.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/20/1_2026-12-20_20-28-35.jpg",
+   "credit": "Photo: DENR Mimaropa · The Philippine Star",
+   "url": "https://www.philstar.com/world/2026/12/21/2578105/1-sea-turtle-saved-romblon",
+   "src": "The Philippine Star"
+  },
   {
    "date": "2026-12-21",
    "tag": "Jeju forest",
