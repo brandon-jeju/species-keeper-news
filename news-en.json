@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "date": "2026-12-22",
@@ -48,6 +48,18 @@
    "credit": "Photo: Blank Park Zoo · St. Louis Public Radio",
    "url": "https://www.stlpr.org/2026-12-21/blandings-turtle-threatened-decline",
    "src": "St. Louis Public Radio"
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://d2nnykqiaju69u.cloudfront.net/pslife_photos/pat_temp/dead%20sea%20turtle%20rises%20to%20232%20inner%20image.jpg",
+   "url": "https://philstarlife.com/index.php/news-and-views/372287-dead-sea-turtles-rises-to-232",
+   "tag": "Sea turtles",
+   "title": "Romblon's dead sea turtle count hits 232, mostly greens",
+   "sum": "Officials in Romblon, Philippines, have now logged 232 dead sea turtles across ten towns, 192 of them green turtles. Investigators are checking fishing gear, toxins and pollution while some nets stay banned, because knowing the cause is the only way to stop it.",
+   "credit": "Photo: DENR MIMAROPA · PhilSTAR Life",
+   "src": "PhilSTAR Life"
   },
   {
    "date": "2026-12-19",

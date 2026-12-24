@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "date": "2026-12-22",
@@ -48,6 +48,18 @@
    "credit": "사진: Blank Park Zoo 제공 · St. Louis Public Radio",
    "url": "https://www.stlpr.org/2026-12-21/blandings-turtle-threatened-decline",
    "src": "St. Louis Public Radio"
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://d2nnykqiaju69u.cloudfront.net/pslife_photos/pat_temp/dead%20sea%20turtle%20rises%20to%20232%20inner%20image.jpg",
+   "url": "https://philstarlife.com/index.php/news-and-views/372287-dead-sea-turtles-rises-to-232",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론 숨진 바다거북 232마리 — 대부분 푸른바다거북",
+   "sum": "필리핀 롬블론 10개 마을에서 숨진 바다거북이 232마리로 늘었고, 그중 192마리가 푸른바다거북이었어요. 정부는 그물 사고·독소·오염 등 원인을 조사하며 일부 그물을 잠시 금지했는데, 원인을 알아야 같은 일을 막을 수 있어요.",
+   "credit": "사진: DENR 미마로파 · PhilSTAR Life",
+   "src": "PhilSTAR Life"
   },
   {
    "date": "2026-12-19",
