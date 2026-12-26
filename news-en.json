@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-27",
+   "tag": "Sea turtles",
+   "title": "Fisherman saves a live green turtle in Romblon",
+   "sum": "A fisherman off Carabao Island in Romblon brought a live female green turtle ashore, and the coast guard and vets are now caring for it. With more than 260 turtles found dead in the province, every survivor matters.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/26/7_2026-12-26_20-36-32.jpg",
+   "credit": "Photo: Coast Guard Station Romblon · Philstar",
+   "url": "https://www.philstar.com/nation/2026/12/27/2579267/fisherman-rescues-sea-turtle-romblon",
+   "src": "Philstar"
+  },
+  {
+   "date": "2026-12-26",
+   "tag": "Sea turtles",
+   "title": "Hatchlings reach the sea despite Romblon turtle deaths",
+   "sum": "While officials test water and seagrass to explain the deaths of over 260 sea turtles in Romblon, hundreds of hatchlings were released on beaches in Batangas, Quezon and elsewhere. Guarding nests keeps the next generation coming even in a hard year.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2026/12/1357150.jpg",
+   "credit": "Photo: Coast Guard Mobile Post-Sariaya · Inquirer",
+   "url": "https://newsinfo.inquirer.net/2363500/new-hatchlings-bring-hope-amid-sea-turtle-crisis-in-romblon",
+   "src": "Inquirer"
+  },
   {
    "date": "2026-12-24",
    "tag": "Sea turtles",

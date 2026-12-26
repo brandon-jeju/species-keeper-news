@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-27",
+   "tag": "바다거북",
+   "title": "필리핀 어민이 살아 있는 푸른바다거북을 구했어요",
+   "sum": "필리핀 롬블론 앞바다에서 어민이 살아 있는 암컷 푸른바다거북을 건져 와 해경과 수의사가 돌보고 있어요. 이 지역에선 바다거북 260여 마리가 죽어, 살아남은 한 마리가 더욱 소중해요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/26/7_2026-12-26_20-36-32.jpg",
+   "credit": "사진: 필리핀 해경 롬블론 지서 · 필리핀스타",
+   "url": "https://www.philstar.com/nation/2026/12/27/2579267/fisherman-rescues-sea-turtle-romblon",
+   "src": "필리핀스타"
+  },
+  {
+   "date": "2026-12-26",
+   "tag": "바다거북",
+   "title": "떼죽음 속에서도 새끼 바다거북들이 바다로 갔어요",
+   "sum": "필리핀 롬블론에서 바다거북 260여 마리가 죽어 원인을 조사하는 가운데, 다른 여러 해변에선 새끼 거북 수백 마리가 바다로 돌아갔어요. 둥지를 지키는 노력이 다음 세대를 이어 준다는 걸 보여 줘요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2026/12/1357150.jpg",
+   "credit": "사진: 필리핀 해경 사리아야 초소 · 인콰이어러",
+   "url": "https://newsinfo.inquirer.net/2363500/new-hatchlings-bring-hope-amid-sea-turtle-crisis-in-romblon",
+   "src": "Inquirer"
+  },
   {
    "date": "2026-12-24",
    "tag": "바다거북",
