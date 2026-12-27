@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "date": "2026-12-27",
@@ -24,6 +24,30 @@
    "credit": "Photo: Coast Guard Mobile Post-Sariaya · Inquirer",
    "url": "https://newsinfo.inquirer.net/2363500/new-hatchlings-bring-hope-amid-sea-turtle-crisis-in-romblon",
    "src": "Inquirer"
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "Sea turtles",
+   "title": "299 baby sea turtles head to the sea in the Philippines",
+   "sum": "Over three days around Christmas, Coast Guard volunteers in Batangas released 299 olive ridley hatchlings into Tayabas Bay. The species is listed as vulnerable, so every hatchling that reaches the water counts.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2026/12/1000036312.jpg",
+   "credit": "Photo: Philippine Coast Guard · Inquirer",
+   "url": "https://newsinfo.inquirer.net/2363390/baby-turtle-releases-in-batangas-draws-foreign-tourists",
+   "src": "Inquirer"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "Jeju sea",
+   "title": "Rescued dolphin 'Anmogi' spotted back at sea with a new wound",
+   "sum": "A Jeju bottlenose dolphin, rescued in Gangneung and treated for four months before release, was filmed by drone with a fresh wound near its dorsal fin. It keeps approaching boats, so researchers urge vessels not to lure it closer.",
+   "lang": "ko",
+   "img": "inat/dolphin-4.jpg",
+   "thumb": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261224.c952ff7d8f3847ec90a76fe4ce0b57a7_P1.jpeg",
+   "credit": "Photo: Oh Seung-mok, Docu Jeju · Kyunghyang",
+   "url": "https://www.khan.co.kr/article/202612241232001",
+   "src": "Kyunghyang Shinmun"
   },
   {
    "date": "2026-12-24",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "date": "2026-12-27",
@@ -24,6 +24,30 @@
    "credit": "사진: 필리핀 해경 사리아야 초소 · 인콰이어러",
    "url": "https://newsinfo.inquirer.net/2363500/new-hatchlings-bring-hope-amid-sea-turtle-crisis-in-romblon",
    "src": "Inquirer"
+  },
+  {
+   "date": "2026-12-25",
+   "tag": "바다거북",
+   "title": "필리핀 바닷가에서 아기 바다거북 299마리가 바다로 갔어요",
+   "sum": "성탄절 무렵 필리핀 바탕가스 해변에서 해안경비대 봉사자들이 올리브각시바다거북 새끼 299마리를 사흘에 걸쳐 바다로 보냈어요. 이 거북은 멸종 위기 취약종이라 새끼 한 마리 한 마리가 소중해요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2026/12/1000036312.jpg",
+   "credit": "사진: 필리핀 해안경비대 제공 · Inquirer",
+   "url": "https://newsinfo.inquirer.net/2363390/baby-turtle-releases-in-batangas-draws-foreign-tourists",
+   "src": "Inquirer"
+  },
+  {
+   "date": "2026-12-24",
+   "tag": "제주 바다",
+   "title": "바다로 돌아간 남방큰돌고래 '안목이', 몸에 새 상처가 생겼어요",
+   "sum": "강릉에서 구조돼 넉 달 치료받고 제주 바다로 돌아간 남방큰돌고래 안목이가 드론에 찍혔는데, 등지느러미 근처에 새 상처가 보였어요. 배에 자꾸 다가가는 습성이 있어 사람들이 배로 가까이 다가가지 말아야 해요.",
+   "lang": "ko",
+   "img": "inat/dolphin-4.jpg",
+   "thumb": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261224.c952ff7d8f3847ec90a76fe4ce0b57a7_P1.jpeg",
+   "credit": "사진: 오승목 다큐제주 감독 제공 · 경향신문",
+   "url": "https://www.khan.co.kr/article/202612241232001",
+   "src": "경향신문"
   },
   {
    "date": "2026-12-24",
