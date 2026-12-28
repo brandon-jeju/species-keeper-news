@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "date": "2026-12-27",
@@ -60,6 +60,18 @@
    "credit": "Photo: SIKAT · The Philippine Business and News",
    "url": "https://thephilbiznews.com/2026/12/24/marine-tests-offer-clues-but-cause-of-turtle-deaths-still-unknown/",
    "src": "The Philippine Business and News"
+  },
+  {
+   "date": "2026-12-23",
+   "tag": "Sea turtles",
+   "title": "Romblon sea turtle death toll climbs to 254, mostly green turtles",
+   "sum": "The number of dead sea turtles found on Romblon's shores in the Philippines has reached 254, and 209 of them are green turtles. Ocean-current models are narrowing down where they came from, but the cause of death is still unknown.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://apicms.thestar.com.my/uploads/images/2026/12/23/4275652.jpg",
+   "credit": "Photo: Jessie Nonjoy Quarre (Philippine Daily Inquirer/ANN) · The Star",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/philippine-sea-turtle-deaths-hit-254-including-209-green-turtles",
+   "src": "The Star"
   },
   {
    "date": "2026-12-22",
