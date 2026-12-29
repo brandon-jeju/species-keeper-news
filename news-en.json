@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-29",
+   "tag": "Sea turtles",
+   "title": "Mystic Aquarium nurses 16 cold-stunned sea turtles",
+   "sum": "Fifteen Kemp's ridleys chilled by cold water and a green turtle found on a Groton beach are being treated at a Connecticut aquarium. Kemp's ridleys are the smallest and most endangered sea turtles, so the team hopes to release them after months of care.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.nbcconnecticut.com/2026/12/split-2-diagonal-1200x675-13-1.jpg?quality=85&strip=all&resize=1200%2C675",
+   "credit": "Photo: Mystic Aquarium · NBC Connecticut",
+   "url": "https://www.nbcconnecticut.com/news/local/mystic-aquarium-cares-for-16-cold-stunned-sea-turtles-including-1-rescued-in-groton/3809468/",
+   "src": "NBC Connecticut"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "Sea turtles",
+   "title": "Romblon turtle toll reaches 282; river tests look normal",
+   "sum": "Dead sea turtles, mostly green turtles, have now been counted in 11 towns of Romblon, bringing the total to 282. Basic river water checks near a mining area met standards, but tests for metals like mercury are still pending.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.interaksyon.com/wp-content/uploads/2026/12/seaturtle-recovered-odiongan.jpg",
+   "credit": "Photo: Odiongan Public Information Office · Interaksyon",
+   "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/29/324142/romblon-records-282-dead-sea-turtles-across-11-towns/",
+   "src": "Interaksyon (Philstar)"
+  },
   {
    "date": "2026-12-27",
    "tag": "Sea turtles",
@@ -332,28 +356,6 @@
    "src": "Mongabay",
    "lang": "en",
    "sum": "In Malaysia, guardians known locally as Geng Tuntung watch riverbanks at night. Their work protects critically endangered river terrapins."
-  },
-  {
-   "date": "2026-10-14",
-   "tag": "Sea turtles",
-   "title": "A loggerhead returns to the sea after 7 years of care",
-   "img": "tmp-s3.jpg",
-   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=288071&topic=C",
-   "src": "Ministry of Oceans",
-   "lang": "ko",
-   "sum": "A loggerhead turtle rescued in 2019 with deep wounds from fishing gear had seven surgeries over seven years. On Oct. 15 it was released back to the sea at Gwangchigi Beach in Seongsan."
-  },
-  {
-   "date": "2026-07-10",
-   "tag": "Invasive",
-   "title": "Red-eared sliders released at the beach die — they’re freshwater turtles",
-   "img": "inat/slider-6.jpg",
-   "url": "https://v.daum.net/v/20260710142812309",
-   "src": "Newspenguin",
-   "thumb": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/10/552812-jEhW40C/20260710142814716ajah.jpg",
-   "credit": "Photo: reader-provided · Newspenguin",
-   "lang": "ko",
-   "sum": "A red-eared slider someone released on a beach near Gyeongju was found injured and later died. Freshwater turtles cannot live in the sea, and releasing invasive species is against the law."
   }
  ]
 }

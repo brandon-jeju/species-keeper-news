@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-29",
+   "tag": "바다거북",
+   "title": "미국 미스틱 수족관, 추위에 지친 바다거북 16마리 돌봐요",
+   "sum": "찬 바닷물에 몸이 굳은 켐프각시바다거북 15마리와 해변에서 발견된 푸른바다거북 1마리가 미국 코네티컷의 수족관에서 치료를 받고 있어요. 가장 작고 가장 위험한 바다거북이라, 몇 달 동안 돌본 뒤 바다로 돌려보낼 계획이에요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.nbcconnecticut.com/2026/12/split-2-diagonal-1200x675-13-1.jpg?quality=85&strip=all&resize=1200%2C675",
+   "credit": "사진: 미스틱 수족관 · NBC 코네티컷",
+   "url": "https://www.nbcconnecticut.com/news/local/mystic-aquarium-cares-for-16-cold-stunned-sea-turtles-including-1-rescued-in-groton/3809468/",
+   "src": "NBC 코네티컷"
+  },
+  {
+   "date": "2026-12-29",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론 바다거북 피해 282마리 — 강물 검사는 정상",
+   "sum": "필리핀 롬블론주 11개 마을에서 죽은 채 발견된 바다거북이 282마리로 늘었고, 대부분 푸른바다거북이에요. 광산과의 관련을 살피려 강물을 검사했더니 기본 항목은 기준 안이었고, 수은 같은 물질은 더 검사해야 해요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.interaksyon.com/wp-content/uploads/2026/12/seaturtle-recovered-odiongan.jpg",
+   "credit": "사진: 오디옹안 홍보실 · 인터악시온",
+   "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/29/324142/romblon-records-282-dead-sea-turtles-across-11-towns/",
+   "src": "인터악시온(필리핀스타)"
+  },
   {
    "date": "2026-12-27",
    "tag": "바다거북",
@@ -332,28 +356,6 @@
    "src": "Mongabay",
    "lang": "en",
    "sum": "말레이시아에서는 「겡 뚠뚱」이라 불리는 지킴이들이 밤마다 강가를 지켜요. 멸종 위기가 아주 심각한 강거북을 보호하려는 활동이에요."
-  },
-  {
-   "date": "2026-10-14",
-   "tag": "바다거북",
-   "title": "붉은바다거북, 7년 치료 끝에 다시 바다로",
-   "img": "tmp-s3.jpg",
-   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=288071&topic=C",
-   "src": "해양수산부",
-   "lang": "ko",
-   "sum": "2019년 서귀포 해안에서 어구에 크게 다쳐 구조된 붉은바다거북이 7년 동안 수술을 7번 받았어요. 그리고 10월 15일 성산 광치기해변에서 다시 바다로 돌아갔어요."
-  },
-  {
-   "date": "2026-07-10",
-   "tag": "외래종",
-   "title": "바닷가에 방생된 붉은귀거북 — 민물거북이라 결국 폐사",
-   "img": "inat/slider-6.jpg",
-   "url": "https://v.daum.net/v/20260710142812309",
-   "src": "뉴스펭귄",
-   "thumb": "https://img1.daumcdn.net/thumb/S1200x630/?fname=https://t1.daumcdn.net/news/202607/10/552812-jEhW40C/20260710142814716ajah.jpg",
-   "credit": "사진: 제보자 제공 · 뉴스펭귄",
-   "lang": "ko",
-   "sum": "경주 문무대왕릉 근처 바닷가에서 누군가 풀어 준 붉은귀거북이 다친 채 발견됐지만 결국 죽었어요. 민물거북은 바다에서 살 수 없고, 생태계교란종을 풀어 주는 건 법으로 금지돼 있어요."
   }
  ]
 }
