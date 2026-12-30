@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-29",
+   "tag": "Sea turtles",
+   "title": "New Year fireworks and bright lights can upset nesting sea turtles",
+   "sum": "The Philippine environment department asked people to hold back on New Year firecrackers. Loud noise and strong light at night can confuse mother turtles coming ashore and newly hatched babies heading to sea.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.gmanews.tv/webpics/2025/01/seaturtles_2025_01_11_09_13_40.jpg",
+   "credit": "Photo: Coast Guard District Southern Tagalog · GMA News",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1014024/firecrackers-artificial-lights-may-disrupt-sea-turtle-nesting-denr-warns/story/",
+   "src": "GMA News"
+  },
   {
    "date": "2026-12-29",
    "tag": "Sea turtles",
@@ -24,6 +36,18 @@
    "credit": "Photo: Odiongan Public Information Office · Interaksyon",
    "url": "https://interaksyon.philstar.com/trends-spotlights/2026/12/29/324142/romblon-records-282-dead-sea-turtles-across-11-towns/",
    "src": "Interaksyon (Philstar)"
+  },
+  {
+   "date": "2026-12-28",
+   "tag": "Sea turtles",
+   "title": "Night patrols guard sea turtle nests in Bataan, Philippines",
+   "sum": "Officials and volunteers in two Bataan beach towns joined night patrols to protect sea turtles coming ashore to lay eggs. Keeping people from disturbing the nests gives the eggs a better chance to hatch safely.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://images.assettype.com/tribune/2026-12-28/r3z9k6yd/98456656523291418245307194886634198064864486n.png?w=1200&auto=format&q=70&rect=0%2C283%2C2048%2C1152&h=675&fit=crop",
+   "credit": "Photo: DENR Central Luzon · Daily Tribune",
+   "url": "https://tribune.net.ph/2026/12/28/denr-stakeholders-intensify-pawikan-conservation-in-bataan",
+   "src": "Daily Tribune"
   },
   {
    "date": "2026-12-27",
@@ -334,28 +358,6 @@
    "src": "Mongabay",
    "lang": "en",
    "sum": "Officials at a Dutch airport seized 26 rare turtles. That is about a tenth of the whole species, showing how serious the wild turtle trade is."
-  },
-  {
-   "date": "2026-11-30",
-   "tag": "Jeju sea",
-   "title": "Drone survey spots about 160 dolphins together off Jeju",
-   "img": "inat/dolphin-4.jpg",
-   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/drone-survey-spots-some-160-dolphins-off-south-koreas-jeju-island",
-   "src": "The Star",
-   "thumb": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4239365.jpg",
-   "credit": "Photo: Docu Jeju TV · The Star",
-   "lang": "en",
-   "sum": "Jeju National University and Docu Jeju used drones to film about 160 Indo-Pacific bottlenose dolphins at once off Pyeongdae-ri. The survey also helps find dolphins caught in discarded fishing gear."
-  },
-  {
-   "date": "2026-11-26",
-   "tag": "World turtles",
-   "title": "The night watchmen guarding Malaysia’s river terrapins",
-   "img": "inat/jara-4.jpg",
-   "url": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/",
-   "src": "Mongabay",
-   "lang": "en",
-   "sum": "In Malaysia, guardians known locally as Geng Tuntung watch riverbanks at night. Their work protects critically endangered river terrapins."
   }
  ]
 }
