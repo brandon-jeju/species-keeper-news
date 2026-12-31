@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2026-12-31",
+   "tag": "Sea turtles",
+   "title": "Toxins found in some Romblon turtles, but cause still unproven",
+   "sum": "Lab tests on four dead turtles found red-tide toxins such as saxitoxin, though at levels local officials say were not near-lethal. With deaths now at 306, investigators say more samples are needed before naming a cause.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/31/turtule-saved_2026-12-31_16-01-44.jpg",
+   "credit": "Photo: Romblon Provincial Information Office · Philstar",
+   "url": "https://www.philstar.com/nation/2026/12/31/2580207/denr-finds-marine-biotoxins-4-dead-turtles-romblon-urges-caution-cause",
+   "src": "Philstar"
+  },
   {
    "date": "2026-12-29",
    "tag": "Sea turtles",
@@ -348,16 +360,6 @@
    "credit": "Photo: Jeju Coast Guard · Kyunghyang",
    "lang": "en",
    "sum": "A young bottlenose dolphin, under a year old and about 1.5 m long, has been staying in Jeju Port after losing its group. The Coast Guard asked boats to steer carefully and people not to feed it."
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "World turtles",
-   "title": "26 rare turtles seized at a Dutch airport — 10% of the species",
-   "img": "inat/sinensis-1.jpg",
-   "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
-   "src": "Mongabay",
-   "lang": "en",
-   "sum": "Officials at a Dutch airport seized 26 rare turtles. That is about a tenth of the whole species, showing how serious the wild turtle trade is."
   }
  ]
 }

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2026-12-31",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론 바다거북 몸에서 독소 발견 — 원인인지는 아직 몰라요",
+   "sum": "숨진 바다거북 4마리를 검사했더니 적조와 관련된 독소가 나왔지만, 양이 많지 않아 떼죽음 원인으로 보기는 이르다고 해요. 피해가 306마리로 늘어난 만큼 더 많은 검사로 진짜 이유를 찾는 것이 중요해요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://media.philstar.com/photos/2026/12/31/turtule-saved_2026-12-31_16-01-44.jpg",
+   "credit": "사진: 롬블론주 공보실 제공 · Philstar",
+   "url": "https://www.philstar.com/nation/2026/12/31/2580207/denr-finds-marine-biotoxins-4-dead-turtles-romblon-urges-caution-cause",
+   "src": "Philstar"
+  },
   {
    "date": "2026-12-29",
    "tag": "바다거북",
@@ -348,16 +360,6 @@
    "credit": "사진: 제주해양경찰서 제공 · 경향신문",
    "lang": "en",
    "sum": "생후 1년이 안 된 1.5m 크기의 어린 큰돌고래가 무리와 떨어져 제주항에 머물고 있어요. 해경은 배끼리 부딪히지 않게 조심하고, 먹이는 주지 말라고 당부했어요."
-  },
-  {
-   "date": "2026-12-03",
-   "tag": "세계 거북",
-   "title": "네덜란드 공항에서 희귀 거북 26마리 압수 — 그 종 전체의 10%",
-   "img": "inat/sinensis-1.jpg",
-   "url": "https://news.mongabay.com/short-article/2026/12/26-rare-turtles-representing-10-of-species-population-seized-at-dutch-airport/",
-   "src": "Mongabay",
-   "lang": "en",
-   "sum": "네덜란드 공항에서 희귀 거북 26마리가 압수됐어요. 그 종 전체의 약 10%나 되는 숫자라, 야생 거북 밀거래가 얼마나 심각한지 보여 줘요."
   }
  ]
 }
