@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-01",
+   "tag": "Sea turtles",
+   "title": "Romblon releases two rescued sea turtles on New Year's Eve",
+   "sum": "A young green turtle named Bubon went back to the sea in Romblon, following an adult named Mona earlier the same day. With more than 300 turtles found dead in the province, each recovered survivor offers a small sign of hope.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2027/01/pawikan-01jan2027.png",
+   "credit": "Photo: MENRO San Fernando, Romblon · INQUIRER.net",
+   "url": "https://newsinfo.inquirer.net/2366050/second-rescued-sea-turtle-released-in-romblon-on-new-years-eve",
+   "src": "INQUIRER.net"
+  },
+  {
+   "date": "2026-12-31",
+   "tag": "Sea turtles",
+   "title": "Marina the green turtle heads home on New Year's Day",
+   "sum": "A Florida turtle hospital spent eight months treating a green turtle that lost a flipper to tumors and tangled fishing line, and planned her release for January 1. Her story shows how discarded fishing line endangers sea life.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://bloximages.newyork1.vip.townnews.com/keysnews.com/content/tncms/assets/v3/editorial/0/c7/0c781af7-5837-4355-95e6-2c9e6366fcc6/6b36a35ea362f.image.jpg?crop=1320%2C693%2C0%2C429&resize=1200%2C630&order=crop%2Cresize",
+   "credit": "Photo: The Turtle Hospital · Key West Citizen",
+   "url": "https://www.keysnews.com/news/local/rehabbed-sea-turtle-marina-returns-home-on-new-year-s-day/article_747b2cac-7462-475c-b2ae-6769b37a817f.html",
+   "src": "Key West Citizen"
+  },
   {
    "date": "2026-12-31",
    "tag": "Sea turtles",
@@ -336,30 +360,6 @@
    "credit": "Photo: Jeju Province · Financial News",
    "url": "https://www.fnnews.com/news/202612111916101010",
    "src": "Financial News"
-  },
-  {
-   "date": "2026-12-09",
-   "tag": "Sea turtles",
-   "title": "US groups sue over delayed green sea turtle habitat protection",
-   "sum": "Two conservation groups went to court because US agencies still have not finalized habitat protections for green sea turtles that were proposed in 2023. Safe nesting beaches and ocean nursery areas are key to helping these turtles recover.",
-   "lang": "en",
-   "img": "tmp-s3.jpg",
-   "thumb": "https://s3-us-west-2.amazonaws.com/s3-wagtail.biolgicaldiversity.org/images/RSGreen_sea_turtle_Ali_Bayless_NOAA_NMFS_PIFSC_.original_X5qZNdk.jpg",
-   "credit": "Photo: Ali Bayless, NOAA/NMFS/PIFSC · Center for Biological Diversity",
-   "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-challenges-failure-to-protect-habitat-for-green-sea-turtles-2026-12-09/",
-   "src": "Center for Biological Diversity"
-  },
-  {
-   "date": "2026-12-09",
-   "tag": "Jeju sea",
-   "title": "A young bottlenose dolphin visits Jeju Port — Coast Guard: watch for boats, no feeding",
-   "img": "inat/dolphin-5.jpg",
-   "url": "https://www.khan.co.kr/en/article/202612091709007",
-   "src": "Kyunghyang",
-   "thumb": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.7f10fc0506504a22b20a1fbcaa6e769a_P1.gif",
-   "credit": "Photo: Jeju Coast Guard · Kyunghyang",
-   "lang": "en",
-   "sum": "A young bottlenose dolphin, under a year old and about 1.5 m long, has been staying in Jeju Port after losing its group. The Coast Guard asked boats to steer carefully and people not to feed it."
   }
  ]
 }

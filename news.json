@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-01",
+   "tag": "바다거북",
+   "title": "필리핀 롬블론, 구조한 바다거북 두 마리를 새해 전날 바다로",
+   "sum": "떼죽음이 이어진 롬블론에서 치료받은 어린 푸른바다거북 '부본'이 어른 거북 '모나'에 이어 바다로 돌아갔어요. 죽은 거북이 300마리를 넘은 가운데, 살려 낸 거북들이 작은 희망이 되고 있어요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://newsinfo.inquirer.net/files/2027/01/pawikan-01jan2027.png",
+   "credit": "사진: MENRO San Fernando, Romblon 제공 · INQUIRER.net",
+   "url": "https://newsinfo.inquirer.net/2366050/second-rescued-sea-turtle-released-in-romblon-on-new-years-eve",
+   "src": "INQUIRER.net"
+  },
+  {
+   "date": "2026-12-31",
+   "tag": "바다거북",
+   "title": "낚싯줄에 걸렸던 바다거북 '마리나', 새해 첫날 바다로 돌아가요",
+   "sum": "미국 플로리다의 거북 병원이 종양과 낚싯줄 얽힘으로 지느러미 하나를 잃은 푸른바다거북을 8달 동안 치료해 새해 첫날 풀어 주기로 했어요. 버려진 낚싯줄이 바다 동물에게 얼마나 위험한지 보여 주는 일이에요.",
+   "lang": "en",
+   "img": "tmp-s3.jpg",
+   "thumb": "https://bloximages.newyork1.vip.townnews.com/keysnews.com/content/tncms/assets/v3/editorial/0/c7/0c781af7-5837-4355-95e6-2c9e6366fcc6/6b36a35ea362f.image.jpg?crop=1320%2C693%2C0%2C429&resize=1200%2C630&order=crop%2Cresize",
+   "credit": "사진: The Turtle Hospital 제공 · Key West Citizen",
+   "url": "https://www.keysnews.com/news/local/rehabbed-sea-turtle-marina-returns-home-on-new-year-s-day/article_747b2cac-7462-475c-b2ae-6769b37a817f.html",
+   "src": "Key West Citizen"
+  },
   {
    "date": "2026-12-31",
    "tag": "바다거북",
@@ -336,30 +360,6 @@
    "credit": "사진: 제주특별자치도 제공 · 파이낸셜뉴스",
    "url": "https://www.fnnews.com/news/202612111916101010",
    "src": "파이낸셜뉴스"
-  },
-  {
-   "date": "2026-12-09",
-   "tag": "바다거북",
-   "title": "미국 환경단체, 푸른바다거북 서식지 보호 늦어진다며 소송",
-   "sum": "미국 환경단체 두 곳이 정부가 3년 전 제안한 푸른바다거북 서식지 보호 지정을 아직 마무리하지 않았다며 법원에 소송을 냈어요. 알 낳는 해변과 어린 거북이 자라는 바다가 지켜져야 거북 수가 회복될 수 있기 때문이에요.",
-   "lang": "en",
-   "img": "tmp-s3.jpg",
-   "thumb": "https://s3-us-west-2.amazonaws.com/s3-wagtail.biolgicaldiversity.org/images/RSGreen_sea_turtle_Ali_Bayless_NOAA_NMFS_PIFSC_.original_X5qZNdk.jpg",
-   "credit": "사진: Ali Bayless, NOAA/NMFS/PIFSC · 생물다양성센터",
-   "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-challenges-failure-to-protect-habitat-for-green-sea-turtles-2026-12-09/",
-   "src": "생물다양성센터(Center for Biological Diversity)"
-  },
-  {
-   "date": "2026-12-09",
-   "tag": "제주 바다",
-   "title": "제주항에 어린 큰돌고래가 찾아왔어요 — 해경 \"배 조심, 먹이 주지 마세요\"",
-   "img": "inat/dolphin-5.jpg",
-   "url": "https://www.khan.co.kr/en/article/202612091709007",
-   "src": "경향신문",
-   "thumb": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.7f10fc0506504a22b20a1fbcaa6e769a_P1.gif",
-   "credit": "사진: 제주해양경찰서 제공 · 경향신문",
-   "lang": "en",
-   "sum": "생후 1년이 안 된 1.5m 크기의 어린 큰돌고래가 무리와 떨어져 제주항에 머물고 있어요. 해경은 배끼리 부딪히지 않게 조심하고, 먹이는 주지 말라고 당부했어요."
   }
  ]
 }
